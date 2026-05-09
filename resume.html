@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khairul Jazli | Portfolio</title>
+    <style>
+        :root {
+            --primary: #1e293b; /* Dark Navy */
+            --accent: #3b82f6;  /* Electric Blue */
+            --text: #334155;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            background-color: var(--light);
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 2rem;
+        }
+
+        .hero h1 { margin: 0; font-size: 2.5rem; letter-spacing: 1px; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; }
+
+        .section-title {
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: #e2e8f0;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 4px;
+            font-weight: 600;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 1rem;
+        }
+
+        .experience-item { margin-bottom: 1.5rem; }
+        .date { color: var(--accent); font-weight: bold; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>KHAIRUL JAZLI</h1>
+        <p>Sales Specialist | Digital Marketing | Web Developer</p>
+        <a href="mailto:jazxhibit@gmail.com" class="cta-button">Hire Me</a>
+    </div>
+</header>
+
+<div class="container">
+    
+    <h2 class="section-title">Professional Summary</h2>
+    <p>A results-oriented professional with 4+ years in commercial sales and a deep technical foundation in web programming. Expert in bridging the gap between business growth and digital innovation.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Sales & Business</h3>
+            <div class="skill-tag">CRM</div>
+            <div class="skill-tag">Telemarketing</div>
+            <div class="skill-tag">Market Analysis</div>
+            <div class="skill-tag">Lead Gen</div>
+            <div class="skill-tag">Team Leadership</div>
+        </div>
+
+        <div class="card">
+            <h3>Tech & Digital</h3>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">SEO</div>
+            <div class="skill-tag">SQL</div>
+            <div class="skill-tag">PHP</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">Web Design</div>
+        </div>
+    </div>
+
+    <h2 class="section-title">Experience Highlights</h2>
+    
+    <div class="experience-item">
+        <strong>Business Development Executive</strong> | Tricomas Marketing<br>
+        <span class="date">Jun 2016 - Sep 2018</span>
+        <ul>
+            <li>Identified new leads through online research and social media.</li>
+            <li>Planned and oversaw new marketing initiatives.</li>
+        </ul>
+    </div>
+
+    <div class="experience-item">
+        <strong>Commercial Sales Representative</strong> | UTS Marketing Solutions<br>
+        <span class="date">Oct 2018 - Oct 2020</span>
+        <ul>
+            <li>Managed live call monitoring and staff motivation.</li>
+            <li>Liaised with PRUDENTIAL to optimize sales performance.</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer style="text-align: center; padding: 2rem; background: #eee; font-size: 0.8rem;">
+    &copy; 2026 Khairul Jazli. Built with Clean Code.
+</footer>
+
+</body>
+</html>
